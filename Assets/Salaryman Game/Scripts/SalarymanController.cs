@@ -30,6 +30,7 @@ public class SalarymanController : MonoBehaviour
     [SerializeField] private int maxJumps = 2;
     [SerializeField] private int currentJumps;
     public int[] salaries = { 100, 200, 300, 400, 500 };
+    public int money;
     private bool grounded = true;
     private bool dashing = false;
     private bool canDash = true;
@@ -64,6 +65,7 @@ public class SalarymanController : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         rb = GetComponent<Rigidbody2D>();
         currentJumps = maxJumps;
+        money = salaries[bossesBeat];
     }
 
     // Update is called once per frame

@@ -22,6 +22,12 @@ TagManager:
   - BossRoom
   - Boundry
   - Boss
+  - Ruler
+  - Mop
+  - Umbrella
+  - Stapler
+  - Briefcase
+  - Printer
   layers:
   - Default
   - TransparentFX
