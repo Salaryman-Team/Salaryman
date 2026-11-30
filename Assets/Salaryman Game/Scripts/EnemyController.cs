@@ -7,12 +7,15 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private int attackCooldown;
     [SerializeField] public int touchingDamage;
     [SerializeField] public int bulletsPerAttack = 3;
+    [SerializeField] private string enemyType;
     [SerializeField] private GameObject attack;
     [SerializeField] private GameObject player;
     public bool canAttack = false;
     private int attackTimer = 10000;
     private int attackCount = 0;
     private bool isFacingRight = true;
+    private bool playerIsRight = true;
+    private bool playerIsAbove = true;
     private Rigidbody2D rb;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -24,25 +27,65 @@ public class EnemyController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (transform.position.x - player.transform.position.x > 0)
+            playerIsRight = false;
+        else
+            playerIsRight = true;
+        if (transform.position.y - player.transform.position.y < 0)
+            playerIsAbove = false;
+        else
+            playerIsAbove = true;
         if(canAttack)
         {
             if (attackTimer >= attackCooldown)
             {
-                if (attackCount == 0)
-                {
-                    attackCooldown = attackCooldown / 6;
-                }
-                if (isFacingRight)
-                    Instantiate(attack, new Vector2(transform.position.x + 1, transform.position.y), Quaternion.identity);
-                else
-                    Instantiate(attack, new Vector2(transform.position.x - 1, transform.position.y), new Quaternion(0, 0, 180, 1));
-                attackTimer = 0;
-                attackCount++;
-                if (attackCount == bulletsPerAttack)
-                {
-                    attackCooldown *= 6;
-                    attackCount = 0;
-                }
+                if(enemyType == "Basic Enemy")
+                { {
+                        if (attackCount == 0)
+                        {
+                            attackCooldown = attackCooldown / 6;
+                        }
+                        if (isFacingRight)
+                            Instantiate(attack, new Vector2(transform.position.x + 1, transform.position.y), Quaternion.identity);
+                        else
+                            Instantiate(attack, new Vector2(transform.position.x - 1, transform.position.y), new Quaternion(0, 0, 180, 1));
+                        attackTimer = 0;
+                        attackCount++;
+                        if (attackCount == bulletsPerAttack)
+                        {
+                            attackCooldown *= 6;
+                            attackCount = 0;
+                        }
+                    } }
+                if(enemyType == "Aiming Enemy")
+                { {
+                        float x;
+                        float y;
+                        if (attackCount == 0)
+                            attackCooldown = attackCooldown / 6;
+
+                        if (playerIsRight)
+                            x = (player.transform.position.x - transform.position.x);
+                        else
+                            x = (transform.position.x - player.transform.position.x);
+                        if (playerIsAbove)
+                            y = (player.transform.position.x - transform.position.x);
+                        else
+                            y = (transform.position.x - player.transform.position.x);
+
+                        if (playerIsRight)
+                            Instantiate(attack, new Vector2(transform.position.x + 1, transform.position.y), new Quaternion (0,0,Mathf.Acos(y/x), 0));
+                        else
+                            Instantiate(attack, new Vector2(transform.position.x - 1, transform.position.y), new Quaternion(0, 0, 180 + Mathf.Acos(y/x), 0));
+
+                        attackTimer = 0;
+                        attackCount++;
+                        if (attackCount == bulletsPerAttack)
+                        {
+                            attackCooldown *= 6;
+                            attackCount = 0;
+                        }
+                    } }
             }
         }
         if (!AmIAboutToWalkOffACliff())
@@ -93,7 +136,7 @@ public class EnemyController : MonoBehaviour
         if (player.transform.position.x > transform.position.x)
         {
             hit = Physics2D.Raycast(new Vector2(transform.position.x + 2, transform.position.y - 2), new Vector2(2, -2), float.PositiveInfinity);
-            if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 0.5f)
+            if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 1f)
             {
                 return false;
             }
@@ -101,7 +144,7 @@ public class EnemyController : MonoBehaviour
         else
         {
             hit = Physics2D.Raycast(new Vector2(transform.position.x - 2, transform.position.y - 2), new Vector2(-2, -2), float.PositiveInfinity);
-            if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 0.5f)
+            if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 1f)
             {
                 return false;
             }
