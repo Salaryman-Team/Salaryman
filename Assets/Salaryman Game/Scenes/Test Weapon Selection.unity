@@ -1649,7 +1649,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 151596136}
         m_TargetAssemblyTypeName: SelectionManager, Assembly-CSharp
         m_MethodName: loadScene
         m_Mode: 1
@@ -2188,7 +2188,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 151596136}
         m_TargetAssemblyTypeName: SelectionManager, Assembly-CSharp
         m_MethodName: quit
         m_Mode: 1
