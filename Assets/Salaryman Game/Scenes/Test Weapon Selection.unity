@@ -1052,8 +1052,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SalarymanController
   standingCollider: {fileID: 384939964}
   standingSprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  attackMelee: {fileID: 4866878121516679606, guid: 8de9280a9f721344a8a847c78c46b648, type: 3}
-  attackRanged: {fileID: 4740716527941615683, guid: c89cea57727c55c46897722a49c5d8ab, type: 3}
+  attackSlash: {fileID: 873604940941331392, guid: d9e791f4fcdde7c4f8000be98d087aa8, type: 3}
+  attackJab: {fileID: 1238806705964401209, guid: 5d275f03485c76648aa65e1677fd7175, type: 3}
+  blockUmbrella: {fileID: 6980559905565216052, guid: 754b0c88275161f4cb880b0a275ecfc3, type: 3}
+  attackSpin: {fileID: 6759175053196143058, guid: 4b3a2ebc6fb1453439a0a2caad1812d1, type: 3}
+  attackStaple: {fileID: 7376380496049519256, guid: 0d0de88c781d5024cadbec785311563f, type: 3}
+  attackBriefcase: {fileID: 1739691391320943318, guid: f0ec6ff1bc6713746b0523bfd754c48c, type: 3}
+  attackPaper: {fileID: 8748814235136737399, guid: e3c8c99e6b10eb747bfa09eea344b533, type: 3}
   attackRangedSpecial: {fileID: 8458974561718933531, guid: f47014f816d8eea4dae6955eb907da24, type: 3}
   attackMeleeSpecial: {fileID: 2690750548282383354, guid: 7334b715d288e2d44af910998a89002f, type: 3}
   pointer: {fileID: 113524992}

@@ -11,8 +11,13 @@ public class SalarymanController : MonoBehaviour
 {
     [SerializeField] private Collider2D standingCollider;
     [SerializeField] private Sprite standingSprite;
-    [SerializeField] private GameObject attackMelee;
-    [SerializeField] private GameObject attackRanged;
+    [SerializeField] private GameObject attackSlash;
+    [SerializeField] private GameObject attackJab;
+    [SerializeField] private GameObject blockUmbrella;
+    [SerializeField] private GameObject attackSpin;
+    [SerializeField] private GameObject attackStaple;
+    [SerializeField] private GameObject attackBriefcase;
+    [SerializeField] private GameObject attackPaper;
     [SerializeField] private GameObject attackRangedSpecial;
     [SerializeField] private GameObject attackMeleeSpecial;
     [SerializeField] private GameObject pointer;
@@ -149,13 +154,33 @@ public class SalarymanController : MonoBehaviour
         if (Input.GetMouseButtonDown(0) && !inSelection)
         {
             if (weaponTypePrimary == 1 && attackCooldown > 50)
-            { 
-                Instantiate(attackMelee, gameObject.transform.position, gameObject.transform.rotation);
+            {
+                Instantiate(attackSlash, gameObject.transform.position, gameObject.transform.rotation);
                 attackCooldown = 0;
             }
             else if (weaponTypePrimary == 2 && attackCooldown > 25)
             {
-                Instantiate(attackRanged, pointer.transform.position, pointer.transform.rotation);
+                Instantiate(attackStaple, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypePrimary == 3 && attackCooldown >= 25)
+            {
+                Instantiate(attackJab, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypePrimary == 4 && attackCooldown >= 60)
+            {
+                Instantiate(attackBriefcase, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypePrimary == 5 && attackCooldown >= 40)
+            {
+                Instantiate(attackJab, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypePrimary == 6 && attackCooldown >= 10)
+            {
+                Instantiate(attackPaper, pointer.transform.position, pointer.transform.rotation);
                 attackCooldown = 0;
             }
         }
@@ -163,12 +188,12 @@ public class SalarymanController : MonoBehaviour
         {
             if (weaponTypeSecondary == 1 && attackCooldownSecondary > 50)
             {
-                Instantiate(attackMelee, gameObject.transform.position, gameObject.transform.rotation);
+                Instantiate(attackSlash, gameObject.transform.position, gameObject.transform.rotation);
                 attackCooldownSecondary = 0;
             }
             else if (weaponTypeSecondary == 2 && attackCooldownSecondary > 25)
             {
-                Instantiate(attackRanged, pointer.transform.position, pointer.transform.rotation);
+                Instantiate(attackStaple, pointer.transform.position, pointer.transform.rotation);
                 attackCooldownSecondary = 0;
             }
         }
@@ -185,7 +210,7 @@ public class SalarymanController : MonoBehaviour
                     transform.position = teleportLocation;
                 }
                 immune = true;
-                Instantiate(attackMelee, gameObject.transform.position, gameObject.transform.rotation);
+                Instantiate(attackSpin, gameObject.transform.position, gameObject.transform.rotation);
                 attackCooldown = 0;
                 immunityCooldown = 0;
             }
