@@ -29,6 +29,8 @@ TagManager:
   - Briefcase
   - Printer
   - Sniper
+  - Tank
+  - Roller
   layers:
   - Default
   - TransparentFX

@@ -30,6 +30,18 @@ public class EnemyRadiusChecker : MonoBehaviour
             SniperController sniperController = enemyObj.GetComponent<SniperController>();
             sniperController.canAttack = true;
         }
+        if (trigger.CompareTag("Tank"))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            TankController tankController = enemyObj.GetComponent<TankController>();
+            tankController.canAttack = true;
+        }
+        if (trigger.CompareTag("Roller"))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            RollerController rollerController = enemyObj.GetComponent<RollerController>();
+            rollerController.canAttack = true;
+        }
     }
     private void OnTriggerExit2D(Collider2D trigger)
     {
