@@ -7,7 +7,7 @@ public class AttackBehaviour : MonoBehaviour
     [SerializeField] private float speed;
     private int timer = 0;
     private Rigidbody2D rb;
-    private Vector2 direction;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

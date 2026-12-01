@@ -28,6 +28,7 @@ TagManager:
   - Stapler
   - Briefcase
   - Printer
+  - Sniper
   layers:
   - Default
   - TransparentFX

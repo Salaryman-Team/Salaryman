@@ -126,13 +126,10 @@ public class SalarymanController : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.LeftShift) && canDash && !grounded)
         {
             if (!(Mathf.Abs(rb.linearVelocity.x) == 0))
-            {
                 rb.linearVelocity = new Vector2((rb.linearVelocity.x / Mathf.Abs(rb.linearVelocity.x)) * dashSpeed, 0);
-            }
             else
-            {
                 rb.linearVelocity = new Vector2((transform.position.x - pointerX) / Mathf.Abs(transform.position.x - pointerX) * dashSpeed * -1, 0);
-            }
+
             canDash = false;
             dashing = true;
             StartCoroutine(DashTimer());
@@ -140,13 +137,10 @@ public class SalarymanController : MonoBehaviour
         else if (Input.GetKeyDown(KeyCode.LeftShift) && canRoll && grounded)
         {
             if (rb.linearVelocity.x != 0)
-            {
                 rb.linearVelocity = new Vector2((rb.linearVelocity.x / Mathf.Abs(rb.linearVelocity.x)) * rollSpeed, 0);
-            }
             else
-            {
                 rb.linearVelocity = new Vector2((transform.position.x - pointerX) / Mathf.Abs(transform.position.x - pointerX) * rollSpeed * -1, 0);
-            }
+
             canRoll = false;
             rolling = true;
             StartCoroutine(RollTimer());
