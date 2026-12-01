@@ -19,7 +19,7 @@ public class AttackBehaviour : MonoBehaviour
     {
         timer++;
         rb.linearVelocity = transform.right * speed * Time.deltaTime;
-        if (timer >= deathTime && speed == 0)
+        if (timer >= deathTime)
             Destroy(gameObject);
 
     }

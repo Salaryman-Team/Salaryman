@@ -155,7 +155,11 @@ public class SalarymanController : MonoBehaviour
         {
             if (weaponTypePrimary == 1 && attackCooldown > 50)
             {
-                Instantiate(attackSlash, gameObject.transform.position, gameObject.transform.rotation);
+                //I need to add a thing to flip the attack
+                if (gameObject.transform.position.x < pointer.transform.position.x)
+                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x + 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
+                else
+                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x - 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
                 attackCooldown = 0;
             }
             else if (weaponTypePrimary == 2 && attackCooldown > 25)
