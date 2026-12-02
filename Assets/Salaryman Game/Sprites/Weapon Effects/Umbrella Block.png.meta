@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 5397279b7892b254d8e98a204399e48a
+guid: f4ff7c223f70df84aa8b8fe100888f66
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -118,10 +118,10 @@ TextureImporter:
       name: Umbrella Block_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 30
-        height: 8
+        x: 2
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,10 +140,10 @@ TextureImporter:
       name: Umbrella Block_1
       rect:
         serializedVersion: 2
-        x: 62
-        y: 0
-        width: 30
-        height: 8
+        x: 26
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,8 +152,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 389c964f162aa7440b180c84f84e9cc7
-      internalID: 1372241833
+      spriteID: 603891f3526743b4eba7be11fe0ce112
+      internalID: -1567788430
       vertices: []
       indices: 
       edges: []
@@ -162,10 +162,10 @@ TextureImporter:
       name: Umbrella Block_2
       rect:
         serializedVersion: 2
-        x: 93
-        y: 0
-        width: 30
-        height: 8
+        x: 38
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,8 +174,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e401f041f220ea343905ccc8ddd7b25b
-      internalID: -1927609917
+      spriteID: f36bed76673286f468d7671c3d6a1f1a
+      internalID: -1406505976
       vertices: []
       indices: 
       edges: []
@@ -184,10 +184,10 @@ TextureImporter:
       name: Umbrella Block_3
       rect:
         serializedVersion: 2
-        x: 124
-        y: 0
-        width: 30
-        height: 8
+        x: 50
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,8 +196,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2c01052626cdb054f88a95beb4b1ebe5
-      internalID: 1718404384
+      spriteID: c41750dde6994c945bb8cb4cfd77005a
+      internalID: 1980737516
       vertices: []
       indices: 
       edges: []
@@ -206,10 +206,10 @@ TextureImporter:
       name: Umbrella Block_4
       rect:
         serializedVersion: 2
-        x: 155
-        y: 0
-        width: 30
-        height: 8
+        x: 62
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -218,8 +218,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d0238a2d294a7e142a496d656cd6abd7
-      internalID: -1068333313
+      spriteID: a0c3a56d0c320314296fd0942368073d
+      internalID: 1069733914
       vertices: []
       indices: 
       edges: []
@@ -228,10 +228,10 @@ TextureImporter:
       name: Umbrella Block_5
       rect:
         serializedVersion: 2
-        x: 186
-        y: 0
-        width: 30
-        height: 8
+        x: 74
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -240,8 +240,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7a3d9dda647cd724ab19f5c153778619
-      internalID: -945047054
+      spriteID: 899e34934a59b6c4c8c46b56cda30d5a
+      internalID: -2086800964
       vertices: []
       indices: 
       edges: []
@@ -250,10 +250,10 @@ TextureImporter:
       name: Umbrella Block_6
       rect:
         serializedVersion: 2
-        x: 217
-        y: 0
-        width: 30
-        height: 8
+        x: 86
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -262,8 +262,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4085486b9a5542c40859119724155e63
-      internalID: 1063099495
+      spriteID: e962f070ec1467d49b31293953b394ea
+      internalID: 458317032
       vertices: []
       indices: 
       edges: []
@@ -272,10 +272,10 @@ TextureImporter:
       name: Umbrella Block_7
       rect:
         serializedVersion: 2
-        x: 248
-        y: 0
-        width: 30
-        height: 8
+        x: 98
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -284,8 +284,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4dae621813e0fa841a02a9ed5a1e5d7e
-      internalID: -1689682251
+      spriteID: 411bd78fdbcd5a048bd591368e0ac2a5
+      internalID: -1245669423
       vertices: []
       indices: 
       edges: []
@@ -294,20 +294,20 @@ TextureImporter:
       name: Umbrella Block_8
       rect:
         serializedVersion: 2
-        x: 31
-        y: 0
-        width: 30
-        height: 8
+        x: 110
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5949b37e0381d724ca929689cf45def5
-      internalID: -1110844431
+      spriteID: 15b6adfe7d556304798c543ee45f16e3
+      internalID: -291609697
       vertices: []
       indices: 
       edges: []
@@ -316,10 +316,10 @@ TextureImporter:
       name: Umbrella Block_9
       rect:
         serializedVersion: 2
-        x: 279
-        y: 0
-        width: 30
-        height: 8
+        x: 14
+        y: 1
+        width: 8
+        height: 30
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -328,8 +328,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7c6dae507c3029742abb42535c6dce95
-      internalID: 2009854835
+      spriteID: 64a5037b5e2ff4f4e82ed3c0ce21c69c
+      internalID: 940789633
       vertices: []
       indices: 
       edges: []
@@ -338,7 +338,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 246bb15adb5edac4791f5f3204b9f918
+    spriteID: 572d8a66b55f74d40ad75cbe43504e8a
     internalID: 0
     vertices: []
     indices: 
@@ -351,15 +351,15 @@ TextureImporter:
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Umbrella Block_0: 5886978459033362684
-      Umbrella Block_1: 1372241833
-      Umbrella Block_2: -1927609917
-      Umbrella Block_3: 1718404384
-      Umbrella Block_4: -1068333313
-      Umbrella Block_5: -945047054
-      Umbrella Block_6: 1063099495
-      Umbrella Block_7: -1689682251
-      Umbrella Block_8: -1110844431
-      Umbrella Block_9: 2009854835
+      Umbrella Block_1: -1567788430
+      Umbrella Block_2: -1406505976
+      Umbrella Block_3: 1980737516
+      Umbrella Block_4: 1069733914
+      Umbrella Block_5: -2086800964
+      Umbrella Block_6: 458317032
+      Umbrella Block_7: -1245669423
+      Umbrella Block_8: -291609697
+      Umbrella Block_9: 940789633
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

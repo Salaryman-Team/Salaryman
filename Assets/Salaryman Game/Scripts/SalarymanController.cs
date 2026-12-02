@@ -18,6 +18,7 @@ public class SalarymanController : MonoBehaviour
     [SerializeField] private GameObject attackStaple;
     [SerializeField] private GameObject attackBriefcase;
     [SerializeField] private GameObject attackPaper;
+    [SerializeField] private GameObject grenade;
     [SerializeField] private GameObject attackRangedSpecial;
     [SerializeField] private GameObject attackMeleeSpecial;
     [SerializeField] private GameObject pointer;
@@ -190,15 +191,39 @@ public class SalarymanController : MonoBehaviour
         }
         else if (Input.GetMouseButtonDown(1) && !inSelection && weaponTypeSecondary != 0)
         {
-            if (weaponTypeSecondary == 1 && attackCooldownSecondary > 50)
+            if (weaponTypeSecondary == 1 && attackCooldown > 50)
             {
-                Instantiate(attackSlash, gameObject.transform.position, gameObject.transform.rotation);
-                attackCooldownSecondary = 0;
+                //I need to add a thing to flip the attack
+                if (gameObject.transform.position.x < pointer.transform.position.x)
+                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x + 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
+                else
+                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x - 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
+                attackCooldown = 0;
             }
-            else if (weaponTypeSecondary == 2 && attackCooldownSecondary > 25)
+            else if (weaponTypeSecondary == 2 && attackCooldown > 25)
             {
                 Instantiate(attackStaple, pointer.transform.position, pointer.transform.rotation);
-                attackCooldownSecondary = 0;
+                attackCooldown = 0;
+            }
+            else if (weaponTypeSecondary == 3 && attackCooldown >= 25)
+            {
+                Instantiate(attackJab, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypeSecondary == 4 && attackCooldown >= 60)
+            {
+                Instantiate(attackBriefcase, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypeSecondary == 5 && attackCooldown >= 40)
+            {
+                Instantiate(attackJab, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
+            }
+            else if (weaponTypeSecondary == 6 && attackCooldown >= 10)
+            {
+                Instantiate(attackPaper, pointer.transform.position, pointer.transform.rotation);
+                attackCooldown = 0;
             }
         }
         else if (Input.GetKeyDown(KeyCode.E))
@@ -215,13 +240,33 @@ public class SalarymanController : MonoBehaviour
                 }
                 immune = true;
                 Instantiate(attackSpin, gameObject.transform.position, gameObject.transform.rotation);
-                attackCooldown = 0;
                 immunityCooldown = 0;
+                specialCooldown = 0;
             }
             else if (weaponTypePrimary == 2 && specialCooldown > 50 && primaryWeaponUpgrade >= 1)
             {
                 Instantiate(attackRangedSpecial, pointer.transform.position, pointer.transform.rotation);
-                attackCooldown = 0;
+                specialCooldown = 0;
+            }
+            else if ((weaponTypePrimary == 3 && specialCooldown > 100 && primaryWeaponUpgrade >= 1))
+            {
+                Instantiate(attackSpin, gameObject.transform.position, gameObject.transform.rotation);
+                specialCooldown = 0;
+            }
+            else if ((weaponTypePrimary == 4 && specialCooldown > 1 && primaryWeaponUpgrade >= 1))
+            {
+                Debug.Log("AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH");
+                specialCooldown = 0;
+            }
+            else if ((weaponTypePrimary == 5 && specialCooldown > 50 && primaryWeaponUpgrade >= 1))
+            {
+                Instantiate(blockUmbrella, pointer.transform.position, new Quaternion(pointer.transform.rotation.x, pointer.transform.rotation.y, pointer.transform.rotation.z, pointer.transform.rotation.w));
+                specialCooldown = 0;
+            }
+            else if ((weaponTypePrimary == 6 && specialCooldown > 100 && primaryWeaponUpgrade >= 1))
+            {
+                Instantiate(grenade, pointer.transform.position, pointer.transform.rotation);
+                specialCooldown = 0;
             }
         }
     }

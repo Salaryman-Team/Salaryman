@@ -19,8 +19,8 @@ public class AttackBehaviour : MonoBehaviour
     {
         timer++;
         rb.linearVelocity = transform.right * speed * Time.deltaTime;
-        if (timer >= deathTime)
-            Destroy(gameObject);
+        //if (timer >= deathTime)
+            //Destroy(gameObject);
 
     }
 
@@ -28,7 +28,7 @@ public class AttackBehaviour : MonoBehaviour
     {
         if (speed > 0 && collision.gameObject.CompareTag("Ground"))
         {
-            Destroy(gameObject);
+            //Destroy(gameObject);
         }
     }
 }
