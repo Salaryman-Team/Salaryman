@@ -30,5 +30,10 @@ public class AttackBehaviour : MonoBehaviour
         {
             Destroy(gameObject);
         }
+
+        if (collision.gameObject.CompareTag("DefenseAttack"))
+        {
+            Destroy(gameObject);
+        }
     }
 }

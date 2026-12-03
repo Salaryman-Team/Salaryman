@@ -7,7 +7,6 @@ public class Grenade : MonoBehaviour
     [SerializeField] private int explosionTime;
     [SerializeField] private GameObject explosion;
     Rigidbody2D rb;
-    private bool stopped = false;
     private int explosionCount = 0;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -34,6 +33,8 @@ public class Grenade : MonoBehaviour
             rb.gravityScale = 0;
             rb.linearVelocity = Vector2.zero;
             rb.freezeRotation = true;
+            Instantiate(explosion, gameObject.transform.position, Quaternion.identity);
+            Destroy(gameObject);
         }
     }
 

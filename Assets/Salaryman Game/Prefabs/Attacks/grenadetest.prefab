@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -181,5 +181,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Grenade
   intialForce: 10
-  explosionTime: 100
-  explosion: {fileID: 4963764354736632548, guid: a5b34fa5abdc9774f94a7d7adb37ae90, type: 3}
+  explosionTime: 10000
+  explosion: {fileID: 1545992428206640318, guid: c127c40ca0a0d9e48af6fa3967b6f0d0, type: 3}

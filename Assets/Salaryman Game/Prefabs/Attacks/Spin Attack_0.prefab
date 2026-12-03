@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -607943889040463499}
   m_Layer: 0
   m_Name: Spin Attack_0
-  m_TagString: Untagged
+  m_TagString: DefenseAttack
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -130,7 +130,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2013b7fc49e644e4fb7530831a5dd55c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackBehaviour
-  deathTime: 100
+  deathTime: 300
   damage: 10
   speed: 0
 --- !u!50 &5554838384253909426
