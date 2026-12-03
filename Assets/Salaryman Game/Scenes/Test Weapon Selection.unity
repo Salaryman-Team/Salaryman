@@ -1059,7 +1059,7 @@ MonoBehaviour:
   attackStaple: {fileID: 7376380496049519256, guid: 0d0de88c781d5024cadbec785311563f, type: 3}
   attackBriefcase: {fileID: 1739691391320943318, guid: f0ec6ff1bc6713746b0523bfd754c48c, type: 3}
   attackPaper: {fileID: 8748814235136737399, guid: e3c8c99e6b10eb747bfa09eea344b533, type: 3}
-  grenade: {fileID: 0}
+  grenade: {fileID: 2829385554777187756, guid: 45a9a1e09df5a464a8724e03dbfdda10, type: 3}
   attackRangedSpecial: {fileID: 8458974561718933531, guid: f47014f816d8eea4dae6955eb907da24, type: 3}
   attackMeleeSpecial: {fileID: 2690750548282383354, guid: 7334b715d288e2d44af910998a89002f, type: 3}
   pointer: {fileID: 113524992}
