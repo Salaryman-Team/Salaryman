@@ -24,7 +24,8 @@ public class EnemyController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(canAttack)
+        Debug.Log("Game Resolution: " + Screen.width + "x" + Screen.height);
+        if (canAttack)
         {
             if (attackTimer >= attackCooldown)
             {
