@@ -32,6 +32,7 @@ TagManager:
   - Tank
   - Roller
   - DefenseAttack
+  - Flyer
   layers:
   - Default
   - TransparentFX
