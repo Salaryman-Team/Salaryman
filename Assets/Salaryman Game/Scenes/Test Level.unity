@@ -5587,6 +5587,34 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9028448865111663490, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
   m_PrefabInstance: {fileID: 913203987}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &928830066 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2102910404349115780, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
+  m_PrefabInstance: {fileID: 4873832820566825013}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &928830072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 928830066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: deec58f05fecbb54cb034a8e832b0bec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PopupController
+  health: 3
+  attackCooldown: 360
+  touchingDamage: 3
+  popup: {fileID: 748004962358312333, guid: b3d24e19d0a5bd349bf96b7e75a384b8, type: 3}
+  player: {fileID: 0}
+  canAttack: 1
+  popupLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  minimumPopupSpacing: 1.5
+  maxSpawnAttempts: 20
 --- !u!1 &947593539
 GameObject:
   m_ObjectHideFlags: 0
@@ -14562,6 +14590,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1886164793260549143, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2102910404349115780, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
       propertyPath: m_Name
       value: BasicRangedEnemy
@@ -14606,10 +14638,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 3896961531995215636, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
+      propertyPath: m_Mass
+      value: 100000
+      objectReference: {fileID: 0}
+    - target: {fileID: 3896961531995215636, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
+      propertyPath: m_Constraints
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3896961531995215636, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
+      propertyPath: m_GravityScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6599461050973485990, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2102910404349115780, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 928830072}
   m_SourcePrefab: {fileID: 100100000, guid: c8b9c011d992f7e4da8daba6930647f1, type: 3}
 --- !u!1001 &9122749612541031849
 PrefabInstance:

@@ -33,6 +33,7 @@ TagManager:
   - Roller
   - DefenseAttack
   - Flyer
+  - 'Popup '
   layers:
   - Default
   - TransparentFX
@@ -40,7 +41,7 @@ TagManager:
   - Boundry
   - Water
   - UI
-  - 
+  - Popup
   - 
   - 
   - 

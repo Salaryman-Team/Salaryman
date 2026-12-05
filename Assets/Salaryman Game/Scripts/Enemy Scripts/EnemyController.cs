@@ -85,7 +85,7 @@ public class EnemyController : MonoBehaviour
     }
 
     private bool AmIAboutToWalkOffACliff()
-    { 
+    {
         RaycastHit2D hit;
         if (player.transform.position.x > transform.position.x)
             hit = Physics2D.Raycast(new Vector2(transform.position.x + 2, transform.position.y - 2), new Vector2(2, -2), float.PositiveInfinity);
