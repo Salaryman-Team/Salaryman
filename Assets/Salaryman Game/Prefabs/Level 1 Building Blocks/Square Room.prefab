@@ -48,6 +48,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ground (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 4001733608928939218, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
+      propertyPath: m_TagString
+      value: Wall
+      objectReference: {fileID: 0}
     - target: {fileID: 9028448865111663490, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
       propertyPath: m_LocalScale.x
       value: 11.859428
@@ -118,6 +122,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ground (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 4001733608928939218, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
+      propertyPath: m_TagString
+      value: Wall
+      objectReference: {fileID: 0}
     - target: {fileID: 9028448865111663490, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
       propertyPath: m_LocalScale.x
       value: 11.82978
@@ -183,6 +191,10 @@ PrefabInstance:
     - target: {fileID: 4001733608928939218, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
       propertyPath: m_Name
       value: Ground (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4001733608928939218, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
+      propertyPath: m_TagString
+      value: Wall
       objectReference: {fileID: 0}
     - target: {fileID: 9028448865111663490, guid: 86dc763870e3e4348ac9c086919e424f, type: 3}
       propertyPath: m_LocalScale.x

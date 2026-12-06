@@ -25,6 +25,11 @@ public class AspectRatioEnforcer : MonoBehaviour
         {
             UpdateAspectRatio();
         }
+        if (camera.orthographicSize == 12)
+            canvas.transform.localScale = new Vector3(0.04562274f, 0.04562274f, 0.04562274f);
+        if (camera.orthographicSize == 7)
+            canvas.transform.localScale = new Vector3(0.02605079f, 0.02605079f, 0.02605079f);
+
     }
 
     void UpdateAspectRatio()

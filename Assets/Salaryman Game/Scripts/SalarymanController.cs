@@ -348,6 +348,16 @@ public class SalarymanController : MonoBehaviour
         }
     }
 
+    private void OnTriggerExit2D(Collider2D trigger)
+    {
+        if (trigger.gameObject.CompareTag("BossRoom"))
+        {
+            currentRoom = trigger.gameObject.tag;
+            camera.transform.position = new Vector3(trigger.GameObject().transform.position.x, trigger.GameObject().transform.position.y, -10);
+            camera.orthographicSize = 7;
+        }
+    }
+
     private void OnTriggerStay2D(Collider2D trigger)
     {
         if (trigger.gameObject.CompareTag("VertRoom"))
@@ -364,7 +374,7 @@ public class SalarymanController : MonoBehaviour
         {
             currentRoom = trigger.gameObject.tag;
             camera.transform.position = new Vector3(trigger.GameObject().transform.position.x, trigger.GameObject().transform.position.y, -10);
-            camera.orthographicSize = 16;
+            camera.orthographicSize = 12;
         }
         if (trigger.gameObject.CompareTag("StaticRoom"))
         {
