@@ -13,9 +13,6 @@ public class PopupController : MonoBehaviour
     private bool isFacingRight = true;
     private Rigidbody2D rb;
     private Camera cam;
-    [SerializeField] private LayerMask popupLayer;
-    [SerializeField] private float minimumPopupSpacing = 1.5f;
-    [SerializeField] private int maxSpawnAttempts = 20;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

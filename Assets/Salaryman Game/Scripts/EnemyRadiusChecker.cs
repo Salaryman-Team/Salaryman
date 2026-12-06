@@ -42,7 +42,7 @@ public class EnemyRadiusChecker : MonoBehaviour
             RollerController rollerController = enemyObj.GetComponent<RollerController>();
             rollerController.canAttack = true;
         }
-        if (trigger.CompareTag("Popup"))
+        if (trigger.CompareTag("Popup "))
         {
             GameObject enemyObj = trigger.gameObject;
             PopupController popupController = enemyObj.GetComponent<PopupController>();
@@ -56,6 +56,30 @@ public class EnemyRadiusChecker : MonoBehaviour
             GameObject enemyObj = trigger.gameObject;
             EnemyController enemyController = enemyObj.GetComponent<EnemyController>();
             enemyController.canAttack = false;
+        }
+        if (trigger.CompareTag("Sniper"))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            SniperController sniperController = enemyObj.GetComponent<SniperController>();
+            sniperController.canAttack = false;
+        }
+        if (trigger.CompareTag("Tank"))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            TankController tankController = enemyObj.GetComponent<TankController>();
+            tankController.canAttack = false;
+        }
+        if (trigger.CompareTag("Roller"))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            RollerController rollerController = enemyObj.GetComponent<RollerController>();
+            rollerController.canAttack = false;
+        }
+        if (trigger.CompareTag("Popup "))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            PopupController popupController = enemyObj.GetComponent<PopupController>();
+            popupController.canAttack = false;
         }
     }
 }

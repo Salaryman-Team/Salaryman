@@ -48,7 +48,7 @@ public class TankController : MonoBehaviour
         }
 
         if (!AmIAboutToWalkOffACliff())
-            rb.linearVelocity = new Vector2(player.transform.position.x - transform.position.x/2, 0).normalized;
+            rb.linearVelocity = new Vector2(player.transform.position.x - transform.position.x, 0).normalized;
         else if (rb.linearVelocityX > 0)
             rb.linearVelocityX -= 0.5f;
 

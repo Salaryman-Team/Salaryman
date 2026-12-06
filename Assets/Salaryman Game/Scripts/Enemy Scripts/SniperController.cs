@@ -27,6 +27,11 @@ public class SniperController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(!canAttack)
+        {
+            lineRenderer.SetPosition(0, transform.position);
+            lineRenderer.SetPosition(1, transform.position);
+        }
         if (canAttack)
         {
             lineRenderer.SetPosition(0, player.transform.position);
