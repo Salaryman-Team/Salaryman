@@ -1,5 +1,4 @@
 using UnityEngine;
-
 public class AttackBehaviour : MonoBehaviour
 {
     [SerializeField] private int deathTime;
@@ -26,14 +25,10 @@ public class AttackBehaviour : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (speed > 0 && collision.gameObject.CompareTag("Ground"))
-        {
+        if (speed > 0 && collision.gameObject.CompareTag("Ground") || speed > 0 && collision.gameObject.CompareTag("Wall"))
             Destroy(gameObject);
-        }
 
         if (collision.gameObject.CompareTag("DefenseAttack"))
-        {
             Destroy(gameObject);
-        }
     }
 }

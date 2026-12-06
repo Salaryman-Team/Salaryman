@@ -109,7 +109,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AttackBehaviour
   deathTime: 10000
   damage: 3
-  speed: 10000
+  speed: 3000
 --- !u!50 &4943526539754288876
 Rigidbody2D:
   serializedVersion: 5

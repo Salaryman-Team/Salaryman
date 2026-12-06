@@ -112,7 +112,7 @@ MonoBehaviour:
   touchingDamage: 3
   popup: {fileID: 748004962358312333, guid: b3d24e19d0a5bd349bf96b7e75a384b8, type: 3}
   player: {fileID: 0}
-  canAttack: 1
+  canAttack: 0
   popupLayer:
     serializedVersion: 2
     m_Bits: 64

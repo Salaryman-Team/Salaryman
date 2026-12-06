@@ -42,6 +42,12 @@ public class EnemyRadiusChecker : MonoBehaviour
             RollerController rollerController = enemyObj.GetComponent<RollerController>();
             rollerController.canAttack = true;
         }
+        if (trigger.CompareTag("Popup"))
+        {
+            GameObject enemyObj = trigger.gameObject;
+            PopupController popupController = enemyObj.GetComponent<PopupController>();
+            popupController.canAttack = true;
+        }
     }
     private void OnTriggerExit2D(Collider2D trigger)
     {

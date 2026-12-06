@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 6210715239356819061}
   m_Layer: 0
   m_Name: Tank
-  m_TagString: Sniper
+  m_TagString: Tank
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -148,7 +148,7 @@ MonoBehaviour:
   attackCooldown: 240
   touchingDamage: 3
   bulletsPerAttack: 1
-  attack: {fileID: 6963671064603213746, guid: 26c442065d1a41b43a4c4aa424a93fd4, type: 3}
+  attack: {fileID: 6963671064603213746, guid: e25a8031683ca5e44a29538df904f086, type: 3}
   player: {fileID: 0}
   canAttack: 0
 --- !u!50 &6210715239356819061
