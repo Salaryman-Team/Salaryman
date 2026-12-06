@@ -157,10 +157,20 @@ public class SalarymanController : MonoBehaviour
             if (weaponTypePrimary == 1 && attackCooldown > 50)
             {
                 //I need to add a thing to flip the attack
-                if (gameObject.transform.position.x < pointer.transform.position.x)
-                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x + 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
-                else
-                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x - 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
+                if(mouseTriangleDegrees <= 190)
+                {
+                    if (gameObject.transform.position.x < pointer.transform.position.x)
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x + (0.75f * (mouseTriangleDegrees / 180f)), pointer.transform.position.y + (0.75f * (mouseTriangleDegrees / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                    else
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x - (0.75f * (mouseTriangleDegrees / 180f)), pointer.transform.position.y + (0.75f * ((mouseTriangleDegrees-90) / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                }
+                else if(mouseTriangleDegrees > 190)
+                {
+                    if (gameObject.transform.position.x < pointer.transform.position.x)
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x + (0.75f * (mouseTriangleDegrees / 360f)), pointer.transform.position.y - (0.75f * (mouseTriangleDegrees / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                    else
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x - (0.75f * (mouseTriangleDegrees / 360f)), pointer.transform.position.y - (0.75f * (mouseTriangleDegrees / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                }
                 attackCooldown = 0;
             }
             else if (weaponTypePrimary == 2 && attackCooldown > 25)
@@ -194,10 +204,20 @@ public class SalarymanController : MonoBehaviour
             if (weaponTypeSecondary == 1 && attackCooldown > 50)
             {
                 //I need to add a thing to flip the attack
-                if (gameObject.transform.position.x < pointer.transform.position.x)
-                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x + 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
-                else
-                    Instantiate(attackSlash, new Vector2(gameObject.transform.position.x - 1.5f, gameObject.transform.position.y), gameObject.transform.rotation);
+                if (mouseTriangleDegrees <= 190)
+                {
+                    if (gameObject.transform.position.x < pointer.transform.position.x)
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x + (0.75f * (mouseTriangleDegrees / 180f)), pointer.transform.position.y + (0.75f * (mouseTriangleDegrees / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                    else
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x - (0.75f * (mouseTriangleDegrees / 180f)), pointer.transform.position.y + (0.75f * ((mouseTriangleDegrees - 90) / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                }
+                else if (mouseTriangleDegrees > 190)
+                {
+                    if (gameObject.transform.position.x < pointer.transform.position.x)
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x + (0.75f * (mouseTriangleDegrees / 360f)), pointer.transform.position.y - (0.75f * (mouseTriangleDegrees / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                    else
+                        Instantiate(attackSlash, new Vector2(pointer.transform.position.x - (0.75f * (mouseTriangleDegrees / 360f)), pointer.transform.position.y - (0.75f * (mouseTriangleDegrees / 180f))), gameObject.transform.rotation * Quaternion.Euler(0, 0, mouseTriangleDegrees));
+                }
                 attackCooldown = 0;
             }
             else if (weaponTypeSecondary == 2 && attackCooldown > 25)
