@@ -23,4 +23,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Salaryman Game/Scenes/Test Level.unity
     guid: 129b26bb9b519d1459cc0ffd2aa6939b
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/Level Select.unity
+    guid: 39722766261134141b9bd03df0f2af9f
   m_configObjects: {}

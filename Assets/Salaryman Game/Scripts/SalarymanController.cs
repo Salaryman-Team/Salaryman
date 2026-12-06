@@ -57,7 +57,7 @@ public class SalarymanController : MonoBehaviour
     private int attackCooldownSecondary = 100;
     private int immunityCooldown = 100;
     private int specialCooldown = 0;
-    public static int bossesBeat;
+    public int bossesBeat;
     public int weaponTypePrimary;
     public int weaponTypeSecondary;
     public int primaryWeaponUpgrade;
