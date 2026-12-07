@@ -1000,17 +1000,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.014083892, y: 0.011050761}
+  m_Offset: {x: 0.008516014, y: 0.0054830313}
   m_SpriteTilingProperty:
-    border: {x: 0.049999997, y: 0.049999997, z: 0.049999997, w: 0.049999997}
+    border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.16, y: 0.16}
-    newSize: {x: 1.014183, y: 2.047454}
+    oldSize: {x: 0.89, y: 2.01}
+    newSize: {x: 0.8948648, y: 1.9849539}
     adaptiveTilingThreshold: 0.5
     drawMode: 2
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.91097873, y: 1.9400505}
+  m_Size: {x: 0.6103165, y: 1.8732369}
   m_EdgeRadius: 0
 --- !u!50 &384939965
 Rigidbody2D:
@@ -1082,6 +1082,7 @@ MonoBehaviour:
   salaries: 64000000c80000002c01000090010000f4010000i
   money: 0
   inSelection: 1
+  bossesBeat: 0
   weaponTypePrimary: 0
   weaponTypeSecondary: 0
   primaryWeaponUpgrade: 0
@@ -1136,12 +1137,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 7926058263004235142, guid: b98debd9cece77146a49f8b82e43089a, type: 3}
   m_Color: {r: 0.7735849, g: 0.7735849, b: 0.7735849, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 1.014183, y: 2.047454}
+  m_Size: {x: 0.8948648, y: 1.9849539}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1156,7 +1157,7 @@ Transform:
   m_GameObject: {fileID: 384939963}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.79999995, y: 2.3200004, z: 0}
+  m_LocalPosition: {x: 0.7403, y: 2.2888, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

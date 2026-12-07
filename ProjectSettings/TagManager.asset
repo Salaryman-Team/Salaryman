@@ -42,7 +42,7 @@ TagManager:
   - Boundry
   - Water
   - UI
-  - 
+  - Ground
   - 
   - 
   - 
@@ -71,6 +71,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: PlayerStuff
+    uniqueID: 1987225097
     locked: 0
   m_RenderingLayers:
   - Default

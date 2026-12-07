@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -5.69, y: 1.74, z: 0}
-  m_LocalScale: {x: 0.57456917, y: 0.57456917, z: 0.57456917}
+  m_LocalScale: {x: 0.3, y: 0.3, z: 0.57456917}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3337038689812066966, guid: a7604f880d2a2734f81a2e7ee6e72f28, type: 3}
-  m_Color: {r: 0.7584905, g: 0.3191384, b: 0.3191384, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -175,7 +175,6 @@ MonoBehaviour:
   attackCooldown: 180
   touchingDamage: 2
   bulletsPerAttack: 3
-  enemyType: Basic
   attack: {fileID: 6963671064603213746, guid: 26c442065d1a41b43a4c4aa424a93fd4, type: 3}
   player: {fileID: 0}
   canAttack: 0

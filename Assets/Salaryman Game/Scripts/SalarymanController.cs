@@ -309,9 +309,14 @@ public class SalarymanController : MonoBehaviour
     {
         if(collision.gameObject.CompareTag("Ground"))
         {
-            grounded = true;
-            canDash = true;
-            currentJumps = maxJumps;
+            RaycastHit2D groundCheck = Physics2D.Raycast(gameObject.transform.position, Vector2.down, 1f, LayerMask.GetMask("Ground"));
+            if (groundCheck)
+            {
+                Debug.Log(groundCheck.collider.gameObject.name);
+                grounded = true;
+                canDash = true;
+                currentJumps = maxJumps;
+            }
         }
         if (collision.gameObject.CompareTag("Enemy") && !rolling && !immune)
         {
