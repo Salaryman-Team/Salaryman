@@ -2910,6 +2910,115 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 64c2095d4ce6b494d83b0a5ed0f55df9, type: 3}
+--- !u!1001 &958513288
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1559939677107666991, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: attackCooldown
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 1559939677107666991, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: bulletsPerAttack
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175114528660759311, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_Name
+      value: Janitor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5175114528660759311, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.215045
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.215045
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.215045
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -28.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -19.819
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -180
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1559939677107666991, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5175114528660759311, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 958513290}
+  m_SourcePrefab: {fileID: 100100000, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+--- !u!1 &958513289 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5175114528660759311, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
+  m_PrefabInstance: {fileID: 958513288}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &958513290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958513289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbf17995edc032c428c77853a5346d46, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JanitorController
+  health: 120
+  attackCooldown: 30
+  touchingDamage: 5
+  bulletsPerAttack: 3
+  attack: {fileID: 6963671064603213746, guid: e25a8031683ca5e44a29538df904f086, type: 3}
+  player: {fileID: 0}
+  canAttack: 0
 --- !u!1001 &988950427
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6961,3 +7070,4 @@ SceneRoots:
   - {fileID: 1152563633}
   - {fileID: 1163759548}
   - {fileID: 318104721}
+  - {fileID: 958513288}

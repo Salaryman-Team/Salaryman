@@ -312,7 +312,6 @@ public class SalarymanController : MonoBehaviour
             RaycastHit2D groundCheck = Physics2D.Raycast(gameObject.transform.position, Vector2.down, 1f, LayerMask.GetMask("Ground"));
             if (groundCheck)
             {
-                Debug.Log(groundCheck.collider.gameObject.name);
                 grounded = true;
                 canDash = true;
                 currentJumps = maxJumps;

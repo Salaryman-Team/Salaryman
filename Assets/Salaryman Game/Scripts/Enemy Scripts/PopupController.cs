@@ -28,6 +28,13 @@ public class PopupController : MonoBehaviour
 
         if (canAttack)
         {
+            if (!AmIAboutToWalkOffACliff())
+                rb.linearVelocity = new Vector2(player.transform.position.x - transform.position.x, 0).normalized;
+            else if (Mathf.Abs(rb.linearVelocityX) > 0)
+                rb.linearVelocityX = 0;
+            if (Mathf.Abs(player.transform.position.x - transform.position.x) <= 3 && Mathf.Abs(player.transform.position.y - transform.position.y) <= 5)
+                rb.linearVelocityX = player.transform.position.x - transform.position.x * -1.5f;
+
             if (attackTimer >= attackCooldown)
             {
                 worldPos.z = -5f;
@@ -36,14 +43,6 @@ public class PopupController : MonoBehaviour
                 attackTimer = 0;
             }
         }
-
-        if (!AmIAboutToWalkOffACliff())
-            rb.linearVelocity = new Vector2(player.transform.position.x - transform.position.x, 0).normalized;
-        else if (rb.linearVelocityX > 0)
-            rb.linearVelocityX -= 0.5f;
-
-        if (Mathf.Abs(player.transform.position.x - transform.position.x) <= 3)
-            rb.linearVelocityX = player.transform.position.x - transform.position.x * -1.5f;
 
         bool dontFlip = Mathf.Abs(player.transform.position.x - transform.position.x) < 1;
 
@@ -78,17 +77,19 @@ public class PopupController : MonoBehaviour
 
     private bool AmIAboutToWalkOffACliff()
     {
+        int layerMask = ~LayerMask.GetMask("Ignore Me Please ", "Ignore Raycast");
+        bool result = true;
+
         RaycastHit2D hit;
         if (player.transform.position.x > transform.position.x)
-            hit = Physics2D.Raycast(new Vector2(transform.position.x + 2, transform.position.y - 2), new Vector2(2, -2), float.PositiveInfinity);
-
+            hit = Physics2D.Raycast(new Vector2(transform.position.x, transform.position.y), new Vector2(2, -2), float.PositiveInfinity, layerMask);
         else
-            hit = Physics2D.Raycast(new Vector2(transform.position.x - 2, transform.position.y - 2), new Vector2(-2, -2), float.PositiveInfinity);
+            hit = Physics2D.Raycast(new Vector2(transform.position.x, transform.position.y), new Vector2(-2, -2), float.PositiveInfinity, layerMask);
 
-        if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 1f)
-            return false;
+        if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 1)
+            result = false;
 
-        return true;
+        return result;
     }
 
     private void flip()

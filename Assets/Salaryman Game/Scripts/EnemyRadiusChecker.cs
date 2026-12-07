@@ -36,12 +36,6 @@ public class EnemyRadiusChecker : MonoBehaviour
             TankController tankController = enemyObj.GetComponent<TankController>();
             tankController.canAttack = true;
         }
-        if (trigger.CompareTag("Roller"))
-        {
-            GameObject enemyObj = trigger.gameObject;
-            RollerController rollerController = enemyObj.GetComponent<RollerController>();
-            rollerController.canAttack = true;
-        }
         if (trigger.CompareTag("Popup "))
         {
             GameObject enemyObj = trigger.gameObject;
@@ -68,12 +62,6 @@ public class EnemyRadiusChecker : MonoBehaviour
             GameObject enemyObj = trigger.gameObject;
             TankController tankController = enemyObj.GetComponent<TankController>();
             tankController.canAttack = false;
-        }
-        if (trigger.CompareTag("Roller"))
-        {
-            GameObject enemyObj = trigger.gameObject;
-            RollerController rollerController = enemyObj.GetComponent<RollerController>();
-            rollerController.canAttack = false;
         }
         if (trigger.CompareTag("Popup "))
         {

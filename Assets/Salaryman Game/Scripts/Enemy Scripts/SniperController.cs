@@ -22,6 +22,7 @@ public class SniperController : MonoBehaviour
         player = GameObject.Find("Player");
         lineRenderer = GetComponent<LineRenderer>();
         lineRenderer.positionCount = 2;
+        flip();
     }
 
     // Update is called once per frame

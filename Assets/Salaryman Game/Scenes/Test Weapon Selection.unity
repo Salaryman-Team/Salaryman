@@ -3122,7 +3122,7 @@ GameObject:
   - component: {fileID: 1548144993}
   - component: {fileID: 1548144995}
   - component: {fileID: 1548144994}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: EnemyRadius
   m_TagString: Radius
   m_Icon: {fileID: 0}

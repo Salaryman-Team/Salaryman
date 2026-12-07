@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2838811508291993406}
   - component: {fileID: 2432896876082148869}
   - component: {fileID: 1621696149851701487}
-  m_Layer: 3
+  m_Layer: 7
   m_Name: Background
   m_TagString: StaticRoom
   m_Icon: {fileID: 0}
