@@ -80,12 +80,12 @@ public class TankController : MonoBehaviour
     {
         RaycastHit2D hit;
         if (player.transform.position.x > transform.position.x)
-            hit = Physics2D.Raycast(new Vector2(transform.position.x + 2, transform.position.y - 2), new Vector2(2, -2), float.PositiveInfinity);
+            hit = Physics2D.Raycast(new Vector2(transform.position.x, transform.position.y), new Vector2(2, -2), float.PositiveInfinity);
 
         else
-            hit = Physics2D.Raycast(new Vector2(transform.position.x - 2, transform.position.y - 2), new Vector2(-2, -2), float.PositiveInfinity);
+            hit = Physics2D.Raycast(new Vector2(transform.position.x, transform.position.y), new Vector2(-2, -2), float.PositiveInfinity);
 
-        if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 1f)
+        if (hit.collider.gameObject.CompareTag("Ground") && hit.distance < 24f)
             return false;
 
         return true;
