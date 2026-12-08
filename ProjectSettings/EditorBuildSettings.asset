@@ -26,4 +26,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Salaryman Game/Scenes/Level Select.unity
     guid: 39722766261134141b9bd03df0f2af9f
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/Middle Managment.unity
+    guid: b5709fa4df3f0054a832bf9a1c576388
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/Toilet.unity
+    guid: a348a6ff137783d4b81776fb75ef6428
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/Wc Bonalds.unity
+    guid: 55aabde4d2b4958438c557fafa38a859
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/Foyer.unity
+    guid: 35f1b468f6cbe1e4988eeeeba5489074
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/CEO Office.unity
+    guid: 51d7b55e65f55cf4ea4a712369591d2a
   m_configObjects: {}
