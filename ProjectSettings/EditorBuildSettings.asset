@@ -41,4 +41,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Salaryman Game/Scenes/CEO Office.unity
     guid: 51d7b55e65f55cf4ea4a712369591d2a
+  - enabled: 1
+    path: Assets/Salaryman Game/Scenes/Win Screen.unity
+    guid: fa7f10055a1f8b54493dd3c94095297e
   m_configObjects: {}

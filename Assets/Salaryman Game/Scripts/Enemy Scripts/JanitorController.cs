@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class JanitorController : MonoBehaviour
 {
@@ -69,10 +70,23 @@ public class JanitorController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Attack"))
         {
-            health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage * (player.GetComponent<SalarymanController>().primaryWeaponUpgrade + 1));
+            health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             Destroy(collision.gameObject);
             if (health <= 0)
-                Destroy(gameObject);
+            {
+                player.GetComponent<SalarymanController>().bossesBeat++;
+                SceneManager.LoadScene("Level Select");
+            }
+        }
+
+        if (collision.gameObject.CompareTag("DefenseAttack") && collision.gameObject.GetComponent<AttackBehaviour>() != null)
+        {
+            health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
+            if (health <= 0)
+            {
+                player.GetComponent<SalarymanController>().bossesBeat++;
+                SceneManager.LoadScene("Level Select");
+            }
         }
     }
 

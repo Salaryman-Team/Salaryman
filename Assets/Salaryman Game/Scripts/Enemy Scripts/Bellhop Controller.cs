@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BellhopController : MonoBehaviour
 {
@@ -80,14 +81,20 @@ public class BellhopController : MonoBehaviour
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             Destroy(collision.gameObject);
             if (health <= 0)
-                Destroy(gameObject);
+            {
+                player.GetComponent<SalarymanController>().bossesBeat++;
+                SceneManager.LoadScene("CEO Office");
+            }
         }
 
         if (collision.gameObject.CompareTag("DefenseAttack") && collision.gameObject.GetComponent<AttackBehaviour>() != null)
         {
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             if (health <= 0)
-                Destroy(gameObject);
+            {
+                player.GetComponent<SalarymanController>().bossesBeat++;
+                SceneManager.LoadScene("CEO Office");
+            }
         }
     }
 
