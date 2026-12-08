@@ -12,6 +12,7 @@ public class HRController : MonoBehaviour
     [SerializeField] private GameObject player;
     private LineRenderer lineRenderer;
     public bool canAttack = false;
+    public bool canTeleport = false;
     private int attackTimer = 20000;
     private int attackCount = 0;
     private float attackRotation = 0;
@@ -39,10 +40,7 @@ public class HRController : MonoBehaviour
             lineRenderer.SetPosition(1, transform.position);
             if (attackTimer >= attackCooldown)
             {
-
-                //Teleport Code
-
-
+                canTeleport = true;
 
                 attackRotation = (Mathf.Atan2((player.transform.position.y - transform.position.y), (player.transform.position.x - transform.position.x))) * Mathf.Rad2Deg;
                 if (attackRotation < 0)

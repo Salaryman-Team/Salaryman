@@ -317,6 +317,7 @@ public class SalarymanController : MonoBehaviour
                 grounded = true;
                 canDash = true;
                 currentJumps = maxJumps;
+                Debug.Log("Touching Ground");
             }
         }
         if (collision.gameObject.CompareTag("Enemy") && !rolling && !immune)
@@ -351,6 +352,17 @@ public class SalarymanController : MonoBehaviour
                     die();
             }
             Destroy(trigger.gameObject);
+        }
+        if (trigger.gameObject.CompareTag("Flyer") && !rolling)
+        {
+            if (!immune)
+            {
+                immunityCooldown = 0;
+                immune = true;
+                health -= trigger.gameObject.GetComponent<BellhopController>().touchingDamage;
+                if (health <= 0)
+                    die();
+            }
         }
     }
 

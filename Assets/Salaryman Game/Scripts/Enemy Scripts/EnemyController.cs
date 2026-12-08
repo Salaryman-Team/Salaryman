@@ -9,6 +9,7 @@ public class EnemyController : MonoBehaviour
     [SerializeField] public int bulletsPerAttack = 3;
     [SerializeField] private GameObject attack;
     [SerializeField] private GameObject player;
+
     public bool canAttack = false;
     private int attackTimer = 10000;
     private int attackCount = 0;

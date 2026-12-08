@@ -17,6 +17,7 @@ public class BellhopController : MonoBehaviour
     public float attackRange;
     public float graceArea;
     private bool isFacingRight = true;
+    private bool goingUp = false;
     private Rigidbody2D rb;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -34,32 +35,41 @@ public class BellhopController : MonoBehaviour
         lineRenderer.SetPosition(0, new Vector3(transform.position.x, rope.transform.position.y, 0f));
         lineRenderer.SetPosition(1, transform.position);
 
-        ySpeed = Mathf.Abs(playerDistance) / rateOfChange;
         playerDistance = player.transform.position.x - transform.position.x;
+        ySpeed = Mathf.Abs(playerDistance) / rateOfChange;
         if(player.transform.position.x == transform.position.x)
         {
             float attackRotation = (Mathf.Atan2((player.transform.position.y - transform.position.y), (player.transform.position.x - transform.position.x))) * Mathf.Rad2Deg;
             Instantiate(package, new Vector2(transform.position.x, transform.position.y - 1), Quaternion.Euler(0f, 0f, attackRotation));
         }
-
-        if (isFacingRight)
+        if(player.transform.position.y >= transform.position.y)
         {
-            rb.linearVelocityX = -xSpeed;
-            if (playerDistance > -attackRange)
-                    rb.linearVelocityY = ySpeed * (playerDistance / Mathf.Abs(playerDistance));
+            goingUp = true;
+            rb.linearVelocityY = ySpeed * Mathf.Abs(playerDistance);
         }
-        else
+        if (transform.position.y >= height)
+            goingUp = false;
+        if (!goingUp)
         {
-            rb.linearVelocityX = xSpeed;
-            if (playerDistance < attackRange)
+            if (isFacingRight)
+            {
+                rb.linearVelocityX = xSpeed;
+                if (playerDistance > -attackRange)
+                    rb.linearVelocityY = -ySpeed * (playerDistance / Mathf.Abs(playerDistance));
+            }
+            else
+            {
+                rb.linearVelocityX = -xSpeed;
+                if (playerDistance < attackRange)
                     rb.linearVelocityY = ySpeed * (playerDistance / Mathf.Abs(playerDistance));
+            }
         }
 
         bool dontFlip = Mathf.Abs(player.transform.position.x - transform.position.x) < 1;
 
-        if (playerDistance < -attackRange - graceArea && !isFacingRight)
+        if (playerDistance < -attackRange - graceArea && isFacingRight)
             flip();
-        else if (playerDistance > attackRange + graceArea && isFacingRight)
+        else if (playerDistance > attackRange + graceArea && !isFacingRight)
             flip();
     }
 

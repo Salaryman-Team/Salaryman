@@ -41,7 +41,7 @@ public class LevelSelectionManager : MonoBehaviour
     }
     public void LoadCEOPenthouse()
     {
-        SceneManager.LoadScene("CEO Penthouse");
+        SceneManager.LoadScene("Foyer");
                 player.GetComponent<SalarymanController>().inSelection = false;
     }
 }

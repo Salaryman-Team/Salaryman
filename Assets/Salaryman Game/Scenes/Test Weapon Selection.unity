@@ -940,11 +940,11 @@ Transform:
   m_GameObject: {fileID: 326882870}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1238.5068, y: -2.7766492, z: -543.2577}
-  m_LocalScale: {x: 21.014416, y: 6.0361967, z: 6.0361967}
+  m_LocalPosition: {x: 0.92129517, y: 0.3668728, z: 0}
+  m_LocalScale: {x: 3.4813998, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1023323518}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &384939963
 GameObject:
@@ -1657,9 +1657,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 151596136}
-        m_TargetAssemblyTypeName: SelectionManager, Assembly-CSharp
-        m_MethodName: loadScene
+      - m_Target: {fileID: 1023323519}
+        m_TargetAssemblyTypeName: LevelSelectionManager, Assembly-CSharp
+        m_MethodName: LoadCEOPenthouse
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2258,6 +2258,7 @@ GameObject:
   - component: {fileID: 1023323517}
   - component: {fileID: 1023323516}
   - component: {fileID: 1023323515}
+  - component: {fileID: 1023323519}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -2336,7 +2337,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1023323514}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 90}
   m_LocalScale: {x: 0.16566722, y: 0.16566722, z: 0.16566722}
   m_ConstrainProportionsScale: 0
@@ -2353,14 +2354,26 @@ RectTransform:
   - {fileID: 1600647298}
   - {fileID: 583750700}
   - {fileID: 1020383309}
-  - {fileID: 326882873}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 206, y: 1}
+  m_AnchoredPosition: {x: 209.72827, y: 0.8}
   m_SizeDelta: {x: 1239, y: 697}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1023323519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023323514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c70e5639ccd5ee943a77c2b24f3ce78b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelSelectionManager
+  player: {fileID: 0}
 --- !u!1 &1049348001
 GameObject:
   m_ObjectHideFlags: 0
@@ -5029,13 +5042,14 @@ SceneRoots:
   m_Roots:
   - {fileID: 126458380}
   - {fileID: 1363382919}
+  - {fileID: 1023323518}
   - {fileID: 113524995}
+  - {fileID: 326882873}
   - {fileID: 1548144993}
   - {fileID: 384939968}
   - {fileID: 151596137}
   - {fileID: 1138658817}
   - {fileID: 746108838}
-  - {fileID: 1023323518}
   - {fileID: 1791576617}
   - {fileID: 2091434907}
   - {fileID: 1610702954}

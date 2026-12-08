@@ -13,7 +13,8 @@ public class AspectRatioEnforcer : MonoBehaviour
 
     void Start()
     {
-         camera = GetComponent<Camera>();
+        canvas = FindAnyObjectByType<Canvas>();
+        camera = GetComponent<Camera>();
         UpdateAspectRatio();
     }
 

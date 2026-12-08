@@ -36,6 +36,7 @@ TagManager:
   - Wall
   - 'Popup '
   - Elevator
+  - TP Location
   layers:
   - Default
   - TransparentFX
