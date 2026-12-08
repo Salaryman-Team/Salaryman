@@ -38,11 +38,7 @@ public class BellhopController : MonoBehaviour
 
         playerDistance = player.transform.position.x - transform.position.x;
         ySpeed = Mathf.Abs(playerDistance) / rateOfChange;
-        if(player.transform.position.x == transform.position.x)
-        {
-            float attackRotation = (Mathf.Atan2((player.transform.position.y - transform.position.y), (player.transform.position.x - transform.position.x))) * Mathf.Rad2Deg;
-            Instantiate(package, new Vector2(transform.position.x, transform.position.y - 1), Quaternion.Euler(0f, 0f, attackRotation));
-        }
+
         if(player.transform.position.y >= transform.position.y)
         {
             goingUp = true;
