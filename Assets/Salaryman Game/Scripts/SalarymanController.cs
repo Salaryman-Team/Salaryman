@@ -79,6 +79,8 @@ public class SalarymanController : MonoBehaviour
     {
         float moveX = Input.GetAxisRaw("Horizontal");
         float moveY = Input.GetAxisRaw("Vertical");
+        if (currentRoom == "Elevator")
+            moveY += 10;
         moveInput = new Vector2(moveX, moveY).normalized;
         pointer.GetComponent<Rigidbody2D>().transform.position = new Vector2(rb.transform.position.x + 2, rb.transform.position.y);
         camera = Camera.main;
@@ -365,6 +367,11 @@ public class SalarymanController : MonoBehaviour
     private void OnTriggerStay2D(Collider2D trigger)
     {
         if (trigger.gameObject.CompareTag("VertRoom"))
+        {
+            currentRoom = trigger.gameObject.tag;
+            camera.transform.position = new Vector3(trigger.GameObject().transform.position.x, transform.position.y, -10);
+        }
+        if (trigger.gameObject.CompareTag("Elevator"))
         {
             currentRoom = trigger.gameObject.tag;
             camera.transform.position = new Vector3(trigger.GameObject().transform.position.x, transform.position.y, -10);
