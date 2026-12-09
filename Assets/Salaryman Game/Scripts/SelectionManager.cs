@@ -117,7 +117,7 @@ public class SelectionManager : MonoBehaviour
     {
         player.GetComponent<SalarymanController>().primaryWeaponUpgrade = primaryUpgrades;
         player.GetComponent<SalarymanController>().inSelection = false;
-        SceneManager.LoadScene("Level Select");
+        SceneManager.LoadScene("Test Level");
     }
 
     public void quit()
