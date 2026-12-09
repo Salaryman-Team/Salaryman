@@ -107,7 +107,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2013b7fc49e644e4fb7530831a5dd55c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttackBehaviour
-  deathTime: 250
+  deathTime: 25
   damage: 10
   speed: 0
 --- !u!58 &5915813807540801085

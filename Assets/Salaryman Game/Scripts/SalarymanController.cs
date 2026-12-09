@@ -71,7 +71,10 @@ public class SalarymanController : MonoBehaviour
         DontDestroyOnLoad(gameObject);
         rb = GetComponent<Rigidbody2D>();
         currentJumps = maxJumps;
-        money = salaries[bossesBeat];
+        if (bossesBeat > 4)
+            money = salaries[4];
+        else
+            money = salaries[bossesBeat];
     }
 
     // Update is called once per frame
@@ -311,7 +314,7 @@ public class SalarymanController : MonoBehaviour
     {
         if(collision.gameObject.CompareTag("Ground"))
         {
-            RaycastHit2D groundCheck = Physics2D.Raycast(transform.position, Vector2.down, 2f, ~LayerMask.GetMask("Ignore Me Please"));
+            RaycastHit2D groundCheck = Physics2D.Raycast(transform.position, Vector2.down, 2f, LayerMask.GetMask("Ground"));
             if (groundCheck)
             {
                 grounded = true;
@@ -413,6 +416,12 @@ public class SalarymanController : MonoBehaviour
         weaponTypeSecondary = 0;
         health = 10;
         SceneManager.LoadScene("Test Weapon Selection");
+        Destroy(pointer);
+        Destroy(gameObject);
+    }
+
+    public void destroySelf()
+    {
         Destroy(pointer);
         Destroy(gameObject);
     }

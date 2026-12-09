@@ -41,7 +41,8 @@ public class LevelSelectionManager : MonoBehaviour
     }
     public void LoadCEOPenthouse()
     {
-        SceneManager.LoadScene("Foyer");
+        //The Bellhop is broken right now, so I'm just circumventing the foyer
+        SceneManager.LoadScene("CEO Office");
                 player.GetComponent<SalarymanController>().inSelection = false;
     }
 }

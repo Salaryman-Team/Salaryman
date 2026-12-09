@@ -100,4 +100,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.33333334
+    functionName: animationComplete
+    data: 
+    objectReferenceParameter: {fileID: 6759175053196143058, guid: 4b3a2ebc6fb1453439a0a2caad1812d1, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

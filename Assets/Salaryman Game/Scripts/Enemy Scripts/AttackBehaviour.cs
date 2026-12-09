@@ -18,7 +18,7 @@ public class AttackBehaviour : MonoBehaviour
     {
         timer++;
         rb.linearVelocity = transform.right * speed * Time.deltaTime;
-        if (timer >= deathTime)
+        if (timer >= deathTime && deathTime >= 0)
             Destroy(gameObject);
 
     }
@@ -30,5 +30,10 @@ public class AttackBehaviour : MonoBehaviour
 
         if (collision.gameObject.CompareTag("DefenseAttack"))
             Destroy(gameObject);
+    }
+
+    public void animationComplete()
+    {
+        Destroy(gameObject);
     }
 }

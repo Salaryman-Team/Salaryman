@@ -167,9 +167,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5529642151050945614, guid: 61990469ef9c8c64198e5c96c251460f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7244218120898111323, guid: 61990469ef9c8c64198e5c96c251460f, type: 3}
       propertyPath: m_Name
       value: Wide Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 7244218120898111323, guid: 61990469ef9c8c64198e5c96c251460f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -258,6 +266,10 @@ PrefabInstance:
     - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_Name
       value: Square Room (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6826904654623717379, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_LocalScale.x
@@ -576,6 +588,272 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8095933312251192461, guid: 540c683a6f726204ba2847b25897bd09, type: 3}
   m_PrefabInstance: {fileID: 312980645}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &324238646
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 324238652}
+  - component: {fileID: 324238651}
+  - component: {fileID: 324238650}
+  - component: {fileID: 324238649}
+  - component: {fileID: 324238648}
+  - component: {fileID: 324238647}
+  m_Layer: 0
+  m_Name: Boundry
+  m_TagString: Boundry
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &324238647
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324238646}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -23.075487, y: 12.69474}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 5.6516685, y: 65.88425}
+  m_EdgeRadius: 0
+--- !u!61 &324238648
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324238646}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 1.4493647, y: 47.519794}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 45.930244, y: 6.717247}
+  m_EdgeRadius: 0
+--- !u!61 &324238649
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324238646}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 25.536358, y: 33.621483}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 4.086212, y: 24.799536}
+  m_EdgeRadius: 0
+--- !u!61 &324238650
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324238646}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 19.003677, y: 1.6285305}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 13.054946, y: 41.53229}
+  m_EdgeRadius: 0
+--- !u!61 &324238651
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324238646}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -3.80406, y: -20.685833}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 35.60838, y: 4.181999}
+  m_EdgeRadius: 0
+--- !u!4 &324238652
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324238646}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.74021, y: 13.62809, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &343352187
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -715,6 +993,10 @@ PrefabInstance:
     - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_Name
       value: Square Room (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6826904654623717379, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_LocalScale.x
@@ -892,6 +1174,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Square Room (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6826904654623717379, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_LocalScale.x
       value: 5.2845607
@@ -1021,6 +1307,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1610033860}
     m_Modifications:
+    - target: {fileID: 2308917091372757613, guid: 6c7a3dae531fec446a89b15c14a31750, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2520637615163872932, guid: 6c7a3dae531fec446a89b15c14a31750, type: 3}
       propertyPath: m_TagString
       value: Ground
@@ -1068,6 +1358,10 @@ PrefabInstance:
     - target: {fileID: 8808103807551739579, guid: 6c7a3dae531fec446a89b15c14a31750, type: 3}
       propertyPath: m_Name
       value: Tall Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 8808103807551739579, guid: 6c7a3dae531fec446a89b15c14a31750, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1572,6 +1866,10 @@ PrefabInstance:
     - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_Name
       value: Square Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6826904654623717379, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_LocalScale.x
@@ -3412,6 +3710,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cafeteria
       objectReference: {fileID: 0}
+    - target: {fileID: 2026735022171361055, guid: aab109cc7909e514698d4576b611e31e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3544540933290377118, guid: aab109cc7909e514698d4576b611e31e, type: 3}
       propertyPath: m_Color.b
       value: 0
@@ -3483,6 +3785,10 @@ PrefabInstance:
     - target: {fileID: 5067430259316274997, guid: aab109cc7909e514698d4576b611e31e, type: 3}
       propertyPath: m_LocalPosition.y
       value: 64.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430270788588679968, guid: aab109cc7909e514698d4576b611e31e, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5693232018931029130, guid: aab109cc7909e514698d4576b611e31e, type: 3}
       propertyPath: m_Color.b
@@ -4088,9 +4394,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5529642151050945614, guid: 61990469ef9c8c64198e5c96c251460f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7244218120898111323, guid: 61990469ef9c8c64198e5c96c251460f, type: 3}
       propertyPath: m_Name
       value: Wide Room (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7244218120898111323, guid: 61990469ef9c8c64198e5c96c251460f, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4450,6 +4764,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Square Room (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 3182876366727220485, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6826904654623717379, guid: e73f42a7993ec624d97b5e30ef4bd5d8, type: 3}
       propertyPath: m_LocalScale.x
       value: 5.2845607
@@ -4717,3 +5035,4 @@ SceneRoots:
   - {fileID: 1740238480}
   - {fileID: 1689990048}
   - {fileID: 1957431422}
+  - {fileID: 324238652}

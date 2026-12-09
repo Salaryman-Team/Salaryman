@@ -26,7 +26,7 @@ public class SelectionManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     private void UpdateText()
@@ -38,7 +38,7 @@ public class SelectionManager : MonoBehaviour
 
     public void setMelee()
     {
-        if(player.GetComponent<SalarymanController>().money >= 50)
+        if (player.GetComponent<SalarymanController>().money >= 50)
         {
             if (player.GetComponent<SalarymanController>().weaponTypePrimary == 0)
             {
@@ -67,7 +67,7 @@ public class SelectionManager : MonoBehaviour
 
     public void setRanged()
     {
-        if(player.GetComponent<SalarymanController>().money >= 50)
+        if (player.GetComponent<SalarymanController>().money >= 50)
         {
             if (player.GetComponent<SalarymanController>().weaponTypePrimary == 0)
             {
@@ -117,11 +117,12 @@ public class SelectionManager : MonoBehaviour
     {
         player.GetComponent<SalarymanController>().primaryWeaponUpgrade = primaryUpgrades;
         player.GetComponent<SalarymanController>().inSelection = false;
-        SceneManager.LoadScene("Test Level");
+        SceneManager.LoadScene("Level Select");
     }
 
     public void quit()
     {
-        Application.Quit();
+        player.GetComponent<SalarymanController>().destroySelf();
+        SceneManager.LoadScene("Main Menu");
     }
 }

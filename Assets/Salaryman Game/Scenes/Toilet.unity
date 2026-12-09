@@ -357,7 +357,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4793789100177814985}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Square Room
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -921,6 +921,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -963,6 +967,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -1392,6 +1400,14 @@ PrefabInstance:
     - target: {fileID: 6012249206782966924, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
       propertyPath: m_Name
       value: Tall Room (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6012249206782966924, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6153521016237051752, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6354994332693146033, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
       propertyPath: m_Color.b
@@ -2130,7 +2146,7 @@ GameObject:
   - component: {fileID: 407055816}
   - component: {fileID: 407055818}
   - component: {fileID: 407055817}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Background
   m_TagString: StaticRoom
   m_Icon: {fileID: 0}
@@ -3081,6 +3097,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -3123,6 +3143,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -3760,7 +3784,7 @@ GameObject:
   - component: {fileID: 613843620}
   - component: {fileID: 613843622}
   - component: {fileID: 613843621}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Background
   m_TagString: StaticRoom
   m_Icon: {fileID: 0}
@@ -4440,7 +4464,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1665049303}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Square Room (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5383,6 +5407,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -5425,6 +5453,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -6673,6 +6705,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -6715,6 +6751,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -7276,6 +7316,14 @@ PrefabInstance:
     - target: {fileID: 6012249206782966924, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
       propertyPath: m_Name
       value: Tall Room (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6012249206782966924, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6153521016237051752, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6354994332693146033, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
       propertyPath: m_Color.b
@@ -7869,6 +7917,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tall Room (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6012249206782966924, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6153521016237051752, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6354994332693146033, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
       propertyPath: m_Color.b
       value: 0.34901962
@@ -7927,6 +7983,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -7969,6 +8029,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -8969,6 +9033,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -9011,6 +9079,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -9310,6 +9382,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -9352,6 +9428,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -9584,6 +9664,14 @@ PrefabInstance:
     - target: {fileID: 4467289601134017736, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
       propertyPath: m_Name
       value: Square Room (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4467289601134017736, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5196088900620092163, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5601966322468982906, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
       propertyPath: m_LocalScale.x
@@ -10791,6 +10879,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Boss Room
       objectReference: {fileID: 0}
+    - target: {fileID: 2026735022171361055, guid: aab109cc7909e514698d4576b611e31e, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3544540933290377118, guid: aab109cc7909e514698d4576b611e31e, type: 3}
       propertyPath: m_Color.b
       value: 0.18039216
@@ -10826,6 +10918,10 @@ PrefabInstance:
     - target: {fileID: 5046558178695468537, guid: aab109cc7909e514698d4576b611e31e, type: 3}
       propertyPath: m_Color.r
       value: 0.34901962
+      objectReference: {fileID: 0}
+    - target: {fileID: 5430270788588679968, guid: aab109cc7909e514698d4576b611e31e, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5693232018931029130, guid: aab109cc7909e514698d4576b611e31e, type: 3}
       propertyPath: m_Color.b
@@ -11723,6 +11819,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tall Room (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6012249206782966924, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6153521016237051752, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6354994332693146033, guid: 795840c1053441b40bcf932e47a5132f, type: 3}
       propertyPath: m_Color.b
       value: 0.34901962
@@ -12388,6 +12492,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Square Room
       objectReference: {fileID: 0}
+    - target: {fileID: 4467289601134017736, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5196088900620092163, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5601966322468982906, guid: e9a6576ca1ad6364394092b87dc92914, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -12469,6 +12581,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wide Room
       objectReference: {fileID: 0}
+    - target: {fileID: 2287347510080346894, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.08453243
@@ -12511,6 +12627,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3838584814985992215, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396132269130199318, guid: 7606734356eca9f49b0fdc71dc2aeb86, type: 3}
+      propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -12641,9 +12761,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2169506872939092625, guid: 8f98fe234d977744d838e7b13ad2487c, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5449938120523794803, guid: 8f98fe234d977744d838e7b13ad2487c, type: 3}
       propertyPath: m_Name
       value: Tall Room
+      objectReference: {fileID: 0}
+    - target: {fileID: 5449938120523794803, guid: 8f98fe234d977744d838e7b13ad2487c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
