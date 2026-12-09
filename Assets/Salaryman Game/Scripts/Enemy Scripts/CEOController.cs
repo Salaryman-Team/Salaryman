@@ -184,7 +184,7 @@ public class CEOController : MonoBehaviour
             Destroy(collision.gameObject);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 player.GetComponent<SalarymanController>().inSelection = true;
                 SceneManager.LoadScene("Win Screen");
             }
@@ -195,7 +195,7 @@ public class CEOController : MonoBehaviour
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 player.GetComponent<SalarymanController>().inSelection = true;
                 SceneManager.LoadScene("Win Screen");
             }

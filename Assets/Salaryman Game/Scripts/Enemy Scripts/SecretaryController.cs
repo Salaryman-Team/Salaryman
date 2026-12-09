@@ -8,6 +8,7 @@ public class SecretaryController : MonoBehaviour
     [SerializeField] private int attackCooldown;
     [SerializeField] public int touchingDamage;
     [SerializeField] public int bulletsPerAttack = 3;
+    [SerializeField] private int range;
     [SerializeField] private GameObject attack;
     [SerializeField] private GameObject player;
     public bool canAttack = false;
@@ -26,6 +27,8 @@ public class SecretaryController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (Mathf.Abs(player.transform.position.x - gameObject.transform.position.x) > range)
+            canAttack = true;
         if (canAttack)
         {
             if (attackTimer >= attackCooldown)
@@ -68,7 +71,7 @@ public class SecretaryController : MonoBehaviour
             Destroy(collision.gameObject);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("Level Select");
             }
         }
@@ -78,7 +81,7 @@ public class SecretaryController : MonoBehaviour
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("Level Select");
             }
         }

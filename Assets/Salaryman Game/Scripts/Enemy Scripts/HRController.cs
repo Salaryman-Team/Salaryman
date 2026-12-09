@@ -87,7 +87,7 @@ public class HRController : MonoBehaviour
             Destroy(collision.gameObject);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("Level Select");
             }
         }
@@ -97,7 +97,7 @@ public class HRController : MonoBehaviour
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("Level Select");
             }
         }

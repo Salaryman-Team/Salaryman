@@ -493,6 +493,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -562,6 +566,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -754,6 +762,63 @@ RectTransform:
   m_AnchoredPosition: {x: -19, y: 33.7}
   m_SizeDelta: {x: 938, y: 528}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1001 &610684039
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.2493784
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.0363293
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 485827098708993566, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4677823066748039944, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
+      propertyPath: m_Name
+      value: Spawn Point
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 671b729d2d7c10a41a518630cad8860a, type: 3}
 --- !u!1 &611721761
 GameObject:
   m_ObjectHideFlags: 0
@@ -848,6 +913,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -918,6 +987,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -987,6 +1060,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1119,6 +1196,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1188,6 +1269,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1396,6 +1481,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1465,6 +1554,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1644,6 +1737,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1746,6 +1843,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1870,6 +1971,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2584,6 +2689,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2653,6 +2762,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2802,6 +2915,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2871,6 +2988,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2942,6 +3063,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3011,6 +3136,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3082,6 +3211,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3151,6 +3284,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3222,6 +3359,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3291,6 +3432,10 @@ PrefabInstance:
     - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
       propertyPath: m_Name
       value: Platform (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3362,6 +3507,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 9094233060249008914, guid: c9f139784fc5ca2479b0a594a4851047, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3380,6 +3529,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 611721762}
     m_Modifications:
+    - target: {fileID: 1029165060836891463, guid: 9c3802571f57f0b42af2882087691539, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     - target: {fileID: 3597288715668142384, guid: 9c3802571f57f0b42af2882087691539, type: 3}
       propertyPath: m_Name
       value: Square Room
@@ -3424,6 +3577,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5331690242779913503, guid: 9c3802571f57f0b42af2882087691539, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 7296692886142085051, guid: 9c3802571f57f0b42af2882087691539, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3442,6 +3603,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 611721762}
     m_Modifications:
+    - target: {fileID: 616252851180122413, guid: ecaba9f813927ac40943d6ae751a6ccb, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     - target: {fileID: 630313137686691180, guid: ecaba9f813927ac40943d6ae751a6ccb, type: 3}
       propertyPath: m_LocalScale.y
       value: 91.264
@@ -3498,6 +3663,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3944539160176619359, guid: ecaba9f813927ac40943d6ae751a6ccb, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
     - target: {fileID: 6808884612807767175, guid: ecaba9f813927ac40943d6ae751a6ccb, type: 3}
       propertyPath: m_Name
       value: Tall Room
@@ -3520,7 +3689,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8617981530199312497, guid: ecaba9f813927ac40943d6ae751a6ccb, type: 3}
       propertyPath: m_TagString
-      value: Elevator
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 9148854501180863079, guid: ecaba9f813927ac40943d6ae751a6ccb, type: 3}
+      propertyPath: m_TagString
+      value: Ground
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3551,3 +3724,4 @@ SceneRoots:
   - {fileID: 1482062738}
   - {fileID: 50604049}
   - {fileID: 950204527}
+  - {fileID: 610684039}

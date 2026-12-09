@@ -57,7 +57,7 @@ public class SalarymanController : MonoBehaviour
     private int attackCooldownSecondary = 100;
     private int immunityCooldown = 100;
     private int specialCooldown = 0;
-    public int bossesBeat;
+    static public int bossesBeat;
     public int weaponTypePrimary;
     public int weaponTypeSecondary;
     public int primaryWeaponUpgrade;
@@ -83,7 +83,7 @@ public class SalarymanController : MonoBehaviour
             moveY += 10;
         moveInput = new Vector2(moveX, moveY).normalized;
         pointer.GetComponent<Rigidbody2D>().transform.position = new Vector2(rb.transform.position.x + 2, rb.transform.position.y);
-        camera = Camera.main;
+        
 
         if (Input.GetKeyDown(KeyCode.Space) && currentJumps > 0 && !dashing)
         {
@@ -415,6 +415,13 @@ public class SalarymanController : MonoBehaviour
         SceneManager.LoadScene("Test Weapon Selection");
         Destroy(pointer);
         Destroy(gameObject);
+    }
+
+    private void OnLevelWasLoaded(int level)
+    {
+        camera = Camera.main;
+        GameObject spawn = GameObject.FindGameObjectWithTag("Spawn");
+        transform.position = spawn.transform.position;
     }
 
     IEnumerator DashTimer()

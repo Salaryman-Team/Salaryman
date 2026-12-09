@@ -37,6 +37,7 @@ TagManager:
   - 'Popup '
   - Elevator
   - TP Location
+  - Spawn
   layers:
   - Default
   - TransparentFX

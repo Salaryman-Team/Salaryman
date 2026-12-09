@@ -78,7 +78,7 @@ public class BellhopController : MonoBehaviour
             Destroy(collision.gameObject);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("CEO Office");
             }
         }
@@ -88,7 +88,7 @@ public class BellhopController : MonoBehaviour
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("CEO Office");
             }
         }

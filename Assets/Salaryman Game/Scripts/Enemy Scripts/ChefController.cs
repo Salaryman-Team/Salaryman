@@ -89,7 +89,7 @@ public class ChefController : MonoBehaviour
             Destroy(collision.gameObject);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("Level Select");
             }
         }
@@ -99,7 +99,7 @@ public class ChefController : MonoBehaviour
             health -= (collision.gameObject.GetComponent<AttackBehaviour>().damage);
             if (health <= 0)
             {
-                player.GetComponent<SalarymanController>().bossesBeat++;
+                SalarymanController.bossesBeat++;
                 SceneManager.LoadScene("Level Select");
             }
         }
